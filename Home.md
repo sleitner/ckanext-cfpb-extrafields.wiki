@@ -5,10 +5,10 @@ vagrant ssh
 # change config.ini to have debug = true
 paster serve /etc/ckan/default/config.ini
 cp /usr/lib/ckan/default/src/ckan/ckan/public/base/css/main.css /usr/lib/ckan/default/src/ckan/ckan/public/base/css/main.debug.css
-# navigate to the localhost at the paster port (localhost:5000) 
-click the debug XX button at the bottom and a list of templates 
-and available variables will appear. Avoid using c.* variables
-when possible.
+# Navigate to the localhost at the paster port (localhost:5000) 
+# Click the debug XX button at the bottom and a list of templates 
+# and available variables will appear. Avoid using c.* variables
+# when possible.
 ```
 # API reference
 
